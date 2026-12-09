@@ -1,0 +1,52 @@
+/* Custom CSS. Tailwind does most of the styling; this file only holds what Tailwind can't do easily. */
+
+/* Fonts (loaded from Google Fonts in index.html) */
+.font-body { font-family: 'DM Sans', system-ui, sans-serif; }
+.font-display { font-family: 'Space Grotesk', 'DM Sans', sans-serif; }
+.font-pixel { font-family: 'Press Start 2P', monospace; } /* Terraria-style brand mark */
+
+/* Section headings */
+.h2 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  font-size: clamp(1.75rem, 5vw, 2.5rem);
+  line-height: 1.1;
+}
+
+/* Nav links: a cyan underline grows on hover */
+.nav-link { background: linear-gradient(#22d3ee, #22d3ee) 0 100% / 0 3px no-repeat; transition: background-size .2s; }
+.nav-link:hover, .nav-link:focus-visible { background-size: 100% 3px; }
+
+/* Buttons */
+.btn { display: inline-block; padding: .75rem 1.5rem; font-weight: 700; transition: background-color .2s, color .2s; }
+
+/* Blocky cards (like Terraria blocks): the cyan shadow shifts on hover */
+.card { border: 2px solid #000; background: #fff; box-shadow: 6px 6px 0 #22d3ee; transition: transform .2s, box-shadow .2s; }
+.card:hover { transform: translate(-3px, -3px); box-shadow: 9px 9px 0 #0d9488; }
+
+/* Skill chips */
+.chip { border: 2px solid #000; padding: .25rem .75rem; font-weight: 500; background: #fff; }
+
+/* Piano keys divider (my signature detail) */
+.piano-keys {
+  position: relative;
+  height: 40px;
+  border-block: 2px solid #000;
+  background: repeating-linear-gradient(90deg, #fff 0 36px, #000 36px 38px);
+}
+.piano-keys::after {
+  content: "";
+  position: absolute;
+  inset: 0 0 38% 0;
+  background: repeating-linear-gradient(90deg, transparent 0 27px, #000 27px 47px, transparent 47px 76px);
+}
+
+/* One entrance animation: the hero fades in when the page loads */
+@keyframes fade-in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+.hero-in { animation: fade-in .7s ease-out both; }
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-in { animation: none; }
+  .card, .nav-link, .btn { transition: none; }
+  html { scroll-behavior: auto; }
+}

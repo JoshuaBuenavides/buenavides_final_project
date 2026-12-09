@@ -1,0 +1,174 @@
+git<!DOCTYPE html>
+<html lang="en" class="scroll-smooth scroll-pt-20">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Joshua C. Buenavides | Portfolio</title>
+  <meta name="description" content="Personal portfolio of Joshua C. Buenavides, BSIT-2C.">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Press+Start+2P&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="font-body bg-white text-black antialiased overflow-x-hidden">
+
+  <!-- NAVIGATION -->
+  <header class="sticky top-0 z-20 bg-white border-b-2 border-black">
+    <nav class="max-w-5xl mx-auto px-5 py-3 flex flex-wrap items-center justify-between gap-x-6 gap-y-2" aria-label="Main navigation">
+      <a href="#home" class="font-pixel text-xs text-teal-600">JCB</a>
+      <ul class="flex flex-wrap gap-x-5 gap-y-1 text-sm font-medium">
+        <li><a class="nav-link" href="#video">Video</a></li>
+        <li><a class="nav-link" href="#about">About</a></li>
+        <li><a class="nav-link" href="#skills">Skills</a></li>
+        <li><a class="nav-link" href="#projects">Projects</a></li>
+        <li><a class="nav-link" href="#contact">Contact</a></li>
+        <li><a class="nav-link" href="#exhibit">Exhibit</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. HERO -->
+    <section id="home" class="max-w-5xl mx-auto px-5 py-14 md:py-24 grid md:grid-cols-[1fr_auto] gap-12 items-center">
+      <div class="hero-in">
+        <h1 class="font-display font-bold text-4xl sm:text-6xl leading-tight">Joshua C. Buenavides</h1>
+        <p class="mt-3 font-display text-2xl text-blue-600">It works.</p>
+        <p class="mt-6 max-w-md text-lg">I’m a second-year IT student from Jamindan, Capiz. I’m patient, calm, and I do my best.</p>
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a href="#projects" class="btn bg-black text-white hover:bg-teal-600">See my projects</a>
+          <a href="#contact" class="btn border-2 border-black hover:bg-cyan-200">Contact me</a>
+        </div>
+      </div>
+      <!-- Replace images/profile.jpg with another photo if you want (keep the same file name) -->
+      <img src="images/profile.jpg" alt="Joshua C. Buenavides wearing a white uniform and ID lanyard" class="hero-in w-52 sm:w-64 md:w-72 aspect-[3/4] object-cover object-top border-2 border-black shadow-[8px_8px_0_0_#22d3ee] justify-self-start md:justify-self-end">
+    </section>
+
+    <div class="piano-keys" aria-hidden="true"></div>
+
+    <!-- 2. VIDEO INTRODUCTION -->
+    <section id="video" class="bg-cyan-50 py-16">
+      <div class="max-w-3xl mx-auto px-5">
+        <h2 class="h2">Say hi in 30 seconds</h2>
+        <!-- 30-second slideshow intro: videos/intro.mp4 (poster: images/video-poster.jpg) -->
+        <video class="mt-8 w-full aspect-video bg-black border-2 border-black shadow-[8px_8px_0_0_#0d9488]" controls playsinline preload="metadata" poster="images/video-poster.jpg">
+          <source src="videos/intro.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+    </section>
+
+    <!-- 3. ABOUT ME -->
+    <section id="about" class="max-w-5xl mx-auto px-5 py-16 grid md:grid-cols-[3fr_2fr] gap-12">
+      <div class="max-w-xl space-y-4 text-lg">
+        <h2 class="h2 mb-6">About me</h2>
+        <p>Hi, I’m Joshua. I’m a BSIT-2C student from Jeana Norte, Jamindan, Capiz.</p>
+        <p>I chose Information Technology because I’ve always been interested in working with technology. So far, I’ve used Python and HTML.</p>
+        <p>When I’m not studying, I like playing Terraria, watching YouTube videos, and playing a little bit of piano. I’m patient, calm, and I do my best.</p>
+      </div>
+      <dl class="card self-start p-6 space-y-4">
+        <div><dt class="text-sm text-black/60">From</dt><dd class="font-medium">Jamindan, Capiz</dd></div>
+        <div><dt class="text-sm text-black/60">Course</dt><dd class="font-medium">BSIT-2C</dd></div>
+        <div><dt class="text-sm text-black/60">Games</dt><dd class="font-medium">Terraria</dd></div>
+        <div><dt class="text-sm text-black/60">Music</dt><dd class="font-medium">A little bit of piano</dd></div>
+      </dl>
+    </section>
+
+    <!-- 4. SKILLS / TOOLS -->
+    <section id="skills" class="bg-cyan-50 py-16">
+      <div class="max-w-5xl mx-auto px-5">
+        <h2 class="h2">Skills and tools</h2>
+        <div class="mt-8 grid sm:grid-cols-2 gap-8">
+          <div class="card p-6">
+            <h3 class="font-display font-bold text-xl text-teal-600">Programming</h3>
+            <ul class="mt-4 flex flex-wrap gap-2"><li class="chip">Python</li><li class="chip">HTML</li></ul>
+          </div>
+          <div class="card p-6">
+            <h3 class="font-display font-bold text-xl text-blue-600">Tools</h3>
+            <ul class="mt-4 flex flex-wrap gap-2"><li class="chip">VS Code</li><li class="chip">MySQL</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PROJECTS -->
+    <section id="projects" data-dakpankaboi="Claude" class="max-w-5xl mx-auto px-5 py-16">
+      <h2 class="h2">Projects</h2>
+      <!-- To edit a project: change the text below and replace images/project1.jpg, project2.jpg, project3.jpg -->
+      <div class="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <article class="card">
+          <img src="images/project1.jpg" alt="Calendar icon with a medical cross for the Clinic Appointment Management System" class="w-full aspect-video object-cover border-b-2 border-black">
+          <div class="p-5 space-y-2 text-sm">
+            <h3 class="font-display font-bold text-xl">Clinic Appointment Management System</h3>
+            <p>A group project about managing clinic appointments. I made the workflow diagram, with help from AI.</p>
+            <p><strong>My role:</strong> Workflow diagram</p>
+            <p><strong>Tools:</strong> <span class="italic text-black/50">Add the tools you used</span></p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="images/project2.jpg" alt="Shield icon with a check mark for the PT-1 Final Project" class="w-full aspect-video object-cover border-b-2 border-black">
+          <div class="p-5 space-y-2 text-sm">
+            <h3 class="font-display font-bold text-xl">PT-1 Final Project</h3>
+            <p>The final project in PT-1. I used AI to fix the grammar in my script.</p>
+            <p><strong>My role:</strong> Compliance &amp; Security Auditor</p>
+            <p><strong>Tools:</strong> <span class="italic text-black/50">Add the tools you used</span></p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="images/project3.jpg" alt="Printer icon for the CC4 Group Activity" class="w-full aspect-video object-cover border-b-2 border-black">
+          <div class="p-5 space-y-2 text-sm">
+            <h3 class="font-display font-bold text-xl">CC4 Group Activity</h3>
+            <p>A group activity in CC4. I printed the hardcopy of our concept paper.</p>
+            <p><strong>My role:</strong> Printed the concept paper</p>
+            <p><strong>Tools:</strong> <span class="italic text-black/50">Add the tools you used</span></p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 6. CONTACT -->
+    <section id="contact" class="bg-black text-white py-16">
+      <div class="max-w-5xl mx-auto px-5">
+        <h2 class="h2">Contact</h2>
+        <p class="mt-4 max-w-md text-lg">Thanks for visiting my page. If you want to say hi or talk about tech, send me a message.</p>
+        <ul class="mt-8 space-y-3 text-lg">
+          <li>Email: <a class="underline decoration-cyan-400 decoration-2 underline-offset-4 hover:text-cyan-300" href="mailto:joshuaq@filamer.edu.ph">joshuaq@filamer.edu.ph</a></li>
+          <li>Facebook: <a class="underline decoration-cyan-400 decoration-2 underline-offset-4 hover:text-cyan-300" href="https://www.facebook.com/share/1A3oMe5JoX/" target="_blank" rel="noopener noreferrer">Joshua C. Buenavides</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- EXHIBIT VISIT (must stay the last section) -->
+    <section id="exhibit" class="max-w-5xl mx-auto px-5 py-16">
+      <h2 class="h2">Exhibit Visit</h2>
+      <!-- Replace images/exhibit1.jpg, exhibit2.jpg and exhibit3.jpg. At least one photo must clearly show your face. -->
+      <div class="mt-8 grid sm:grid-cols-3 gap-8">
+        <figure class="card">
+          <img src="images/exhibit1.jpg" alt="A student in a navy jacket trying a project on a laptop at the ITE 1 Exhibit Visit" class="w-full aspect-[4/3] object-cover border-b-2 border-black">
+          <figcaption class="p-3 text-sm">Trying out a 3rd year project at the Exhibit Visit.</figcaption>
+        </figure>
+        <figure class="card">
+          <img src="images/exhibit2.jpg" alt="Students watching a project on a laptop at the ITE 1 Exhibit Visit" class="w-full aspect-[4/3] object-cover border-b-2 border-black">
+          <figcaption class="p-3 text-sm">Watching a project run on the laptop.</figcaption>
+        </figure>
+        <figure class="card">
+          <img src="images/exhibit3.jpg" alt="The Nerve-wire booth by Singhvengers with an instruction sheet, QR gear cards and a laptop running the game" class="w-full aspect-[4/3] object-cover border-b-2 border-black">
+          <figcaption class="p-3 text-sm">The Nerve-wire booth by Singhvengers, with QR gear cards on the table.</figcaption>
+        </figure>
+      </div>
+      <div class="mt-12 max-w-2xl">
+        <h3 class="font-display font-bold text-2xl">My story</h3>
+        <!-- Add 1 to 3 more sentences in your own words (the story needs 5 to 8 sentences). -->
+        <p class="mt-4 text-lg">On December 7, I went to the ITE 1 Exhibit Visit to see the 3rd year final projects. The project I enjoyed the most was Nerve-wire by Singhvengers. It was the first time I saw something like it. I was surprised at how differently they applied motion tracking to their games. When I reach 3rd year, I would like to build something like that.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t-2 border-black py-6 text-center text-sm">
+    Joshua C. Buenavides, BSIT-2C. ITE 1 Final Project.
+  </footer>
+
+</body>
+</html>
